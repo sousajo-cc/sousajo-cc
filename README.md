@@ -1,6 +1,6 @@
 He/Him. Quality guy working with C++, Bazel, Python, Ansible, ELK and whatever comes handy :)
 
-* 🌍  I'm based in Porto(PT) and Cáceres(ES)
+* 🌍  I'm based in Porto(PT) and Valencia(ES)
 * 🖥️  See my portfolio at [sousajo-cc](http://sousajo-cc.github.io)
 * ✉️  You can contact me at [jorge.pinto.sousa@proton.me](mailto:jorge.pinto.sousa@proton.me)
 * 🧠  I'm learning Rust
