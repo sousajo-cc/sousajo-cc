@@ -1,10 +1,9 @@
-He/Him. Quality guy working with C++, Bazel, Python, Ansible, ELK and whatever comes handy :)
+He/Him. Head of Engineering Development.
 
-* 🌍  I'm based in Porto(PT) and Valencia(ES)
-* 🖥️  See my portfolio at [sousajo-cc](http://sousajo-cc.github.io)
+* 🌍  I'm based in Porto(PT) and Caceres(ES)
+* 🖥️  See my CV at [sousajo-cc](http://sousajo-cc.github.io)
 * ✉️  You can contact me at [jorge.pinto.sousa@proton.me](mailto:jorge.pinto.sousa@proton.me)
-* 🧠  I'm learning Rust
-* 🤝  I'm open to collaborating on interesting stuff.
+
 
 Play Chaz -> https://sjgames.github.io/chaz_web
 
